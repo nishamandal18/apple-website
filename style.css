@@ -1,9 +1,53 @@
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    /* font-family: applefont; */
+    font-family: Arial, Helvetica, sans-serif;
 }
-#nav{
+
+html,
+body {
+height: 100%;
+    width: 100%;
+}
+
+#main{
     height: 100%;
     width: 100%;
+    background-color: black;
+}
+
+#nav1{
+    height: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    /* background-color: rgb(34, 34, 34); */
+}
+
+#nav1 h4{
+    color: rgb(217, 216, 216);
+    font-weight: 300;
+    font-size: 12px;
+    
+}
+
+#nav1 h4 i {
+    font-size: 18px;
+}
+
+#nv
+
+#nav2{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(26, 26, 26);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }

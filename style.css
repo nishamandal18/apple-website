@@ -30,7 +30,7 @@ height: 100%;
 }
 
 #nav1 h4{
-    color: rgb(217, 216, 216);
+    color: rgb(207, 206, 206);
     font-weight: 300;
     font-size: 12px;
     
@@ -40,14 +40,25 @@ height: 100%;
     font-size: 18px;
 }
 
-#nv
-
 #nav2{
     height: 50px;
     width: 100%;
     background-color: rgb(26, 26, 26);
-    color: white;
+    color: rgb(216, 213, 213);
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+#nav2 h4{
+    font-weight: 300;
+    font-size: 14px;
+}
+
+#center {
+   height: 91%;
+   width: 100%;
+   background-image: url(./hero__bsveixlwbms2_medium_2x.jpg);
+   background-position: center;
+   background-size: cover;
 }
